@@ -7,7 +7,7 @@
   </p>
 
   <h3>Привет, я Никита — Icy-beep.</h3>
-  <p>Разрабатываю настольные приложения, экспериментирую с созданием игр и участвую в разработке Space Station 13.</p>
+  <p>Разрабатываю настольные приложения, экспериментирую с созданием игр и модификаций к ним, участвую в разработке Space Station 13.</p>
 </div>
 
 ### [ 01 / Инструменты ]
@@ -24,8 +24,8 @@
 
 | Репозиторий | Описание | Стек |
 | :--- | :--- | :--- |
-| [Steam Achievement Tracker](https://github.com/Icy-beep/steam-achievement-tracker) | Настольное приложение для просмотра достижений Steam. | `Python` |
-| [agro-tools](https://github.com/Icy-beep/agro-tools) | Экспериментальные программные инструменты для сельского хозяйства. | `Python` |
+| [Steam Achievement Tracker](https://github.com/Icy-beep/steam-achievement-tracker) | Настольное приложение для отслеживания достижений Steam. | `Python` |
+| [agro-tools](https://github.com/Icy-beep/agro-tools) | Справочник агронома для полевой работы. | `Python` |
 | [Sewages-Punks](https://github.com/Icy-beep/Sewages-Punks) | Игровой проект. | `Python` |
 | [TowerDefense](https://github.com/Icy-beep/TowerDefense) | Игровой проект в жанре Tower Defense. | `Python` |
 | [SS13 PDA Themes](https://github.com/Icy-beep/SS13-TG-PDA_themes) | Пользовательские темы КПК для Space Station 13 на базе TG. | `SCSS` |
@@ -35,7 +35,7 @@
 
 **[Primera](https://github.com/SpaceStation220/Primera)** — форк Space Station 13.
 
-Игровые механики, настройка интерфейсов, пиксельная графика и внутриигровое тестирование.
+Игровые механики, настройка интерфейсов и пиксельная графика.
 
 ![Принято](https://img.shields.io/badge/PR%20%23143-%D0%9F%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D0%BE-142735?style=flat-square&logo=github&logoColor=83DBF4)
 
@@ -56,5 +56,5 @@
 ---
 
 <div align="center">
-  <sub>КОНЕЦ ПЕРЕДАЧИ // <a href="https://github.com/Icy-beep?tab=repositories">ВСЕ РЕПОЗИТОРИИ</a></sub>
+  <sub>END // <a href="https://github.com/Icy-beep?tab=repositories">ВСЕ РЕПОЗИТОРИИ</a></sub>
 </div>
