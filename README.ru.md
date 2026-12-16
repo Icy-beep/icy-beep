@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="ICY//BEEP — Development / Modding / Open Source" width="100%" />
+  <img src="assets/banner2.svg" alt="ICY//BEEP — Development / Modding / Open Source" width="100%" />
 
   <p>
     <a href="https://github.com/Icy-beep"><img src="https://img.shields.io/badge/ENG-142735?style=flat-square" alt="English" /></a>
