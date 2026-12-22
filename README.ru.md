@@ -13,12 +13,11 @@
 ### [ 01 / Инструменты ]
 
 ![Python](https://img.shields.io/badge/Python-142735?style=for-the-badge&logo=python&logoColor=83DBF4)
-![C#](https://img.shields.io/badge/C%23-142735?style=for-the-badge&logo=dotnet&logoColor=83DBF4)
-![SQL](https://img.shields.io/badge/SQL-142735?style=for-the-badge)
-![BYOND DM](https://img.shields.io/badge/BYOND%20DM-142735?style=for-the-badge&logoColor=83DBF4)
-![SCSS](https://img.shields.io/badge/SCSS-142735?style=for-the-badge&logo=sass&logoColor=83DBF4)
 ![Git](https://img.shields.io/badge/Git-142735?style=for-the-badge&logo=git&logoColor=83DBF4)
-![PowerShell](https://img.shields.io/badge/PowerShell-142735?style=for-the-badge&logo=powershell&logoColor=83DBF4)
+![SQL](https://img.shields.io/badge/SQL-142735?style=for-the-badge)
+![SCSS](https://img.shields.io/badge/SCSS-142735?style=for-the-badge&logo=sass&logoColor=83DBF4)
+![C#](https://img.shields.io/badge/C%23-142735?style=for-the-badge&logo=dotnet&logoColor=83DBF4)
+![BYOND DM](https://img.shields.io/badge/BYOND%20DM-142735?style=for-the-badge&logoColor=83DBF4)
 
 ### [ 02 / Избранные проекты ]
 
